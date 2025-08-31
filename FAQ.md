@@ -29,7 +29,7 @@ A: Currently only Satisfactory Tools import is supported, but you can always ent
 ## Technical Issues
 
 ### Q: My factory isn't validating. What's wrong?
-A: Check that all your recipe counts are correct, and that each has enough input materials. Fractional counts are supported, e.g. `Pure Iron Ingot x1.5`. (Raw resources (iron ore, water, etc.) don't need sources)
+A: Check that all your recipe counts are correct, and that each has enough input materials. Fractional counts are supported, e.g. `Pure Iron Ingot x1.5`. (Raw resources like iron ore, water, etc. don't need sources)
 
 ### Q: The Satisfactory Tools import isn't working. What should I check?
 A: Make sure you're copying lines that start with "Recipe_" including the quotes, and that each recipe is on its own line. Check the [instructions](../Import-from-Satisfactory-Tools) for more info.
