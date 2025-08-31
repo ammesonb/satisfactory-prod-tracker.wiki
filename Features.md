@@ -21,7 +21,12 @@ Each floor can have a custom name and icon to help you organize your factory vis
 ![Map Panel](https://raw.githubusercontent.com/ammesonb/satisfactory-prod-tracker/main/images/nav-panel.png)
 
 Easily navigate between recipe inputs and outputs with the integrated map panel.
-Click on any ingredient to jump to where it's produced or consumed.
+
+### Recipe Materials
+
+![Ingredient Link](https://raw.githubusercontent.com/ammesonb/satisfactory-prod-tracker/main/images/material-link.png)
+
+Click on any ingredient or product to jump to where it's produced or consumed.
 
 ## Recipe Snapshots
 
